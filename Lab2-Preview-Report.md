@@ -13,7 +13,7 @@ Booting process 主要是指完成硬體啟動到進入操作系統的這段過�
 本次實驗主要就是在啟動嵌入式linux系統 Nitrogen6X board，一開始便是安裝 u-boot在board的快閃記憶體。過程包括下載、解壓縮、
 複製到SD卡上，之後再將SD卡插到 board上，此時便可以透過連接線將board連接到電腦上，重新寫入u-boot並更新。
   
-* **Questions about the topic or our lab**
+* **Questions about the topic or our lab**  
  主要是安裝程序，目前沒有問題  
 
 ### OS kernel and file system
