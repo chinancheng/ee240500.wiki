@@ -18,7 +18,7 @@ Cross-compiler 即為交叉編譯器，就是在現在的系統平台下產生�
 CMake 是「cross platform make」的縮寫，為開放原始碼的跨平台的自動化建置系統。CMake 最大的特色就是依照平台、編譯器產生標準的建構檔(而非執行檔)，然後再依一般的建置方式使用。
  
 * **Related parts of our lab**  
-本次實驗將透過 CMake 來自動 cross-compile OpenCV。(OpenCV是一個跨平台的電腦視覺庫，使用在開發時的圖像處理、電腦視覺以及模式識別程式。) 並在 board上執行 OpenCV。
+本次實驗將透過 CMake 來自動 cross-compile OpenCV。(OpenCV是一個跨平台的電腦視覺庫，使用在開發時的圖像處理、電腦視覺以及模式識別程式。) 並在 board上執行 OpenCV example。
 
 * **Questions about the topic or our lab**  
 不太了解檔案或軟體建構的過程以及建構檔的功能 
