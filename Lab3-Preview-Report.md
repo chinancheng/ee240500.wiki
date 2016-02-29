@@ -11,7 +11,7 @@ Cross-compiler 即為交叉編譯器，就是在現在的系統平台下產生�
 本次實驗一開始就是要安裝 ARM GCC (cross-compiler tool chain for Nitrogen6X)，再利用helloworld程式去測試 ARM GCC 是否能正確使用。  
   
 * **Questions about the topic or our lab**  
- 
+自訂指令 PRJROOT 和 PRJSRC 除了能減少打一長串目錄的時間外，還有其他特別的意義讓我們特別去自訂？
 
 ### CMake
 * **Introduction**  
