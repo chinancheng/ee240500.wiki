@@ -5,7 +5,7 @@
 
 ### Cross-compiler tool chains
 * **Introduction**  
-
+Cross-compiler 即為交叉編譯器，就是在現在的系統平台下產生另一個系統平台下能執行的程式的編譯器。例如：在WINDOWS PC主機產生能在ANDORID 手機上執行的程式。而在嵌入式系統上，則要利用x86 PC主機產生能在嵌入式主機上能執行的程式，以此來彌補大多數嵌入式系統主機資源較少，運算較慢的問題。
 
 * **Related parts of our lab**  
 
