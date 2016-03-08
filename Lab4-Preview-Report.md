@@ -18,4 +18,4 @@
 本次實驗主要是安裝並建立 NFS伺服器在host端，重新recompile一個支援NFS的kernel，並利用新的kernel(SD CARD)開機，利用cross-compile helloworld來進行測試。接下來將NFS的資料夾當作root files system 進行開機(在u-boot環境下進行設定)，再次利用helloworld_arm做測試。
 
 * **Questions about the topic or our lab**  
-
+目前尚無
