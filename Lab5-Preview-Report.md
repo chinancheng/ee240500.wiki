@@ -36,5 +36,5 @@
 本次實驗主要是利用board去開啟sensors-RGraph.html這個網頁。而sensors-RGraph.html是用AJAX的技術去捕捉 sensors 的 data 再使用RGraph library 繪製出三軸的data。
 
 * **Questions about the topic or our lab**  
-1.還是不太了解web framework的作用
+1.還是不太了解web framework的作用  
 2.為什麼要以html的網頁來查看數據
