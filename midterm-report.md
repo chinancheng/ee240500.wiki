@@ -1,5 +1,10 @@
 # Midterm Report
-### 題目：環境探測機      
+### 題目：環境探測機 
+### 硬體：  
+* accelerometers
+* Nitrogen6X board
+* Ubuntu system (PC)   
+      
 ### 內容：
 * 利用三軸加速器模擬車子的前進後退轉彎，紀錄軌跡在HTML網頁上。  
 * HTML的網頁上有障礙物的存在，當車子快碰到障礙物時，網頁會發出警告。  [Picture](https://raw.githubusercontent.com/guy14301/ee240500/master/2.jpg) 
