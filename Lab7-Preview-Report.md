@@ -17,11 +17,11 @@ gdb全名為 GNU Debugger，主要是GNU系統中的偵錯器，具有移攜性�
 該程式能夠與另一端的GDB程式溝通，可以利用Serial Cable 或是支援TCP/IP協定傳輸的網路，在TCP/IP網路及協定上加上傳輸GDB專有的除錯操作用通訊協定，就能執行遠端偵錯。  
 * **Related parts of our lab**  
 此次的lab 一開始便是在lab6 所做出來的rootfs 上安裝許多package，其中包含 gdb, gdbserver。並利用gdb command 來對helloworld 進行 debug。後面也會利用gdbserver 在Nitrogen6X 上進行遠端debug。      
-* **Questions about the topic or our lab**  
-目前無    
-### System emulator     
+* **Questions about the topic or our lab**    
+目前無     
+  
+### System emulator
 * **Introduction**     
- 
 **emulator**  
 emulator即為模擬器，透過軟體模擬硬體處理器的功能和指令系統的程式使一個平台上的系統能夠執行其他平台上的軟體。  
 **OProfile**  
