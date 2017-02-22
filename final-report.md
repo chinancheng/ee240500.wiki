@@ -24,4 +24,4 @@ My original goal was using boe-bot with webcam to tracking the specific human or
 2.判斷遠近很容易因為面積而誤判遠近(例如：放得很近，但是是側面面向 webcam，這時就會發生誤判。)  但是考慮到只有一個 webcam 很難做到景深辨識，因此我還是使用判斷面積的方法。  
  
 ###CODE：
-**[fimal.cpp](https://github.com/guy14301/ee240500/blob/master/main.cpp)**
+**[fimal.cpp](https://github.com/guy14301/ee240500/blob/master/final.cpp)**
