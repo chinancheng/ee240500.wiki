@@ -11,7 +11,7 @@ Qt
 原本的目標是設計能讓boe-bot搭載 webcam 對特定的人(或物體)進行跟拍，在開始前先存入被拍攝對象會一直出現在畫面的配件或部分(ex：鞋子)，並在拍攝途中利用 opencv 對該物在畫面的位置進行辨認，進而來對前進方向做判斷。而後我將它修改成只能對特定的顏色做辨識，我以橘色的瓶蓋來進行實作。  
 
 My original goal was using boe-bot with webcam to tracking the specific human or object.       
-主要做法是：    
+主要做法是 (my method to implement) ：    
 1.利用 webcam 獲得影像資訊  
   use webcam to get the video.  
 2.利用 opencv 對影片進行處理，判斷橘色最大面積的重心點的位置，如果偏左，XBee 就會送出向左轉的指令，而偏右亦是如此。  
